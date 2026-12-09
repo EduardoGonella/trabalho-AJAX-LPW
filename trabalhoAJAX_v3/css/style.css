@@ -1,0 +1,207 @@
+/* ================================
+   TEMA JURASSIC PARK
+   ================================ */
+
+:root {
+    --verde-floresta: #183d24;
+    --verde: #2e6b3d;
+    --verde-claro: #4f8f45;
+    --amarelo: #f2c94c;
+    --amarelo-escuro: #c99d22;
+    --marrom: #4a2f1b;
+    --creme: #f4eedc;
+    --escuro: #151a16;
+}
+
+/* Corpo da página */
+body {
+    background-color: #e8e3d2;
+    color: #222;
+    font-family: Arial, sans-serif;
+}
+
+/* ================================
+   MENU
+   ================================ */
+
+.navbar {
+    background: var(--verde-floresta) !important;
+    border-bottom: 5px solid var(--amarelo);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+}
+
+.navbar-brand {
+    color: var(--amarelo) !important;
+    font-weight: bold;
+    font-size: 1.4rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.nav-link {
+    color: white !important;
+    font-weight: bold;
+}
+
+.nav-link:hover {
+    color: var(--amarelo) !important;
+}
+
+/* Dropdown */
+.dropdown-menu {
+    background-color: var(--verde-floresta);
+    border: 2px solid var(--amarelo);
+}
+
+.dropdown-item {
+    color: white;
+}
+
+.dropdown-item:hover {
+    background-color: var(--verde);
+    color: var(--amarelo);
+}
+
+/* ================================
+   TÍTULOS
+   ================================ */
+
+h1, h2, h3 {
+    color: var(--verde-floresta);
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+h3 {
+    border-left: 8px solid var(--amarelo);
+    padding-left: 12px;
+    margin-top: 25px;
+    margin-bottom: 20px;
+}
+
+/* ================================
+   BOTÕES
+   ================================ */
+
+.btn-primary {
+    background-color: var(--verde);
+    border-color: var(--verde-floresta);
+    font-weight: bold;
+}
+
+.btn-primary:hover {
+    background-color: var(--verde-floresta);
+    border-color: var(--verde-floresta);
+}
+
+.btn-success {
+    background-color: var(--verde);
+    border-color: var(--verde-floresta);
+    font-weight: bold;
+}
+
+.btn-success:hover {
+    background-color: var(--verde-floresta);
+}
+
+/* ================================
+   TABELA
+   ================================ */
+
+.table {
+    background-color: var(--creme);
+    border: 2px solid var(--verde-floresta);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    color: white !important;
+}
+
+.table thead,
+.table tr:first-child {
+    background-color: var(--verde-floresta);
+    color: white;
+}
+
+.table th {
+    background-color: var(--verde-escuro) !important;
+    color: white !important;
+    border-color: var(--verde);
+}
+
+.table td {
+    vertical-align: middle;
+    color: black !important;
+}
+
+.table-striped > tbody > tr:nth-of-type(odd) > * {
+    background-color: #eee8d5;
+}
+
+.table tbody tr:hover td {
+    background-color: #d8dfc9;
+}
+
+/* ================================
+   FORMULÁRIO
+   ================================ */
+
+form {
+    background-color: var(--creme);
+    padding: 25px;
+    border-radius: 8px;
+    border: 2px solid var(--verde-floresta);
+    border-top: 7px solid var(--amarelo);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+form label {
+    color: var(--verde-floresta);
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.form-control,
+.form-select {
+    border: 2px solid #aaa;
+    border-radius: 5px;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--verde);
+    box-shadow: 0 0 0 0.2rem rgba(46, 107, 61, 0.2);
+}
+
+/* ================================
+   BOTÕES DE EDITAR / EXCLUIR
+   ================================ */
+
+table img {
+    width: 30px;
+    height: 30px;
+    transition: 0.2s;
+}
+
+table img:hover {
+    transform: scale(1.15);
+}
+
+/* ================================
+   ALERTA
+   ================================ */
+
+.alert-danger {
+    border-left: 6px solid #8b0000;
+}
+
+/* ================================
+   RODAPÉ
+   ================================ */
+
+footer {
+    background-color: var(--verde-floresta);
+    color: white;
+    margin-top: 40px;
+    padding: 20px;
+    text-align: center;
+    border-top: 5px solid var(--amarelo);
+}
